@@ -1,0 +1,14 @@
+version: "3.9"
+services:
+  mysql:
+    image: mysql:8.3
+    container_name: php-procedural
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+    ports:
+      - "3306:3306"
+    volumes:
+      - efrei-php-procedural:/var/lib/mysql
+volumes:
+  efrei-php-procedural:
